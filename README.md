@@ -1,7 +1,6 @@
 # Data Core Analytics
 
-Piattaforma desktop per pulizia, trasformazione, analisi statistica, time series,
-machine learning e reporting di dataset con una catena di agenti ai che porta da una domanda di business a un report verificato.
+Piattaforma desktop per pulizia, trasformazione, analisi statistica, machine learning e reporting di dataset con una catena di agenti ai che porta da una domanda di business a un report verificato.
 
 **[Prova la demo](https://andreapollastrelli95.github.io/data-core-analytics/)** ·
 
@@ -15,7 +14,7 @@ machine learning e reporting di dataset con una catena di agenti ai che porta da
 * **Assistente in chat integrato nel flusso:** Un pannello laterale accessibile da qualsiasi sezione risponde a domande, accetta documenti e immagini e può includere, solo se attivato, una sintesi del dataset corrente senza interrompere le attività in corso.
 * **Controllo su dati inviati e limiti d'uso:** Il programma limita il numero di richieste al modello per contenere i consumi, chiede conferma prima di trasmettere dati o file e consente di effettuare controlli iniziali sui dati in totale autonomia locale.
 * **Esportazioni multiple e stabilità operativa:** I risultati possono essere salvati in vari formati di documento e foglio di calcolo, con una gestione pensata per mantenere l'interfaccia reattiva durante le elaborazioni e prevenire blocchi improvvisi in caso di errori sui dati.
-* 
+  
 ![Demo: serie temporale e previsione](docs/demo-3.png)
 
 ![Data Core Analytics](docs/screenshot-1.png)
